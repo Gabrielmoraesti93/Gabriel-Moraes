@@ -1,39 +1,31 @@
-# # 👋 Olá, eu sou Gabriel Moraes
+# Gabriel Santos Moraes
 
-Sou profissional de TI em transição para desenvolvimento de software e gestão ágil.  
-Atualmente estudando **Java, JavaScript e Scrum**, com foco em construir projetos reais e crescer na área tech.
+**Analista de Governança de TI / ITSM** — operações críticas, gestão de incidentes e SLA, liderança de equipes.
 
----
+Experiência em ambientes de alta criticidade (Caixa Econômica Federal, TCU, Neoenergia e CNP), por empresas como Stefanini, Global Hitss, Digisystem e Lanlink. Liderança de equipes de 8 a 10 pessoas, em operações com cerca de 100 chamados/mês, com foco em estabilidade, previsibilidade e melhoria contínua.
 
-## 🚀 Sobre mim
-- Supervisor de produção em time de TI  
-- Estudando para atuar como **Dev / Scrum Master**  
-- Interesse em automação, sistemas web e produtos digitais  
-- Buscando oportunidades e projetos práticos
+## O que eu faço
 
----
+- Governança de serviços de TI e ITSM (incidentes, problemas, SLA/OLA, MTTR, escalonamentos)
+- Monitoramento e observabilidade: Dynatrace, Grafana, Zabbix
+- Gestão de demandas e indicadores: Jira, dashboards e relatórios de operação
+- Liderança operacional: escalas, distribuição de demandas, alinhamentos e melhoria de processos
 
-## 🧠 Tecnologias & Ferramentas
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code)
+## Certificações e formação
 
----
+- ITIL 4 Foundation · ISO 20000 Foundation · ISO 9001 Foundation · Scrum Foundation · HDI-SCTL
+- Tecnólogo em Análise e Desenvolvimento de Sistemas — Estácio (2024)
 
-## 💻 Projetos em Destaque
-- 🔹 **Sistema de Chamados de TI**  
-- 🔹 **CRUD de Usuários com Login**  
-- 🔹 **Automação com Java**  
+## Projetos
 
-*(ver repositórios fixados abaixo)*
+- **Moraes Tech Brasília** — site comercial de suporte de TI para residências e empresas: https://gabrielmoraesti93.github.io/MoraesTech
+- Case de gestão de incidentes e SLA (SRE/ITSM)
+- AutoSAC — atendimento pós-venda com NPS e follow-ups
+- Sistema de gestão para fotógrafa (demandas, kanban e pagamentos)
 
----
+## Contato
 
-## 📫 Contato
-- LinkedIn:https://www.linkedin.com/in/gabrielsmoraesagile/
-- GitHub: https://github.com/Gabrielmoraesti93  
-- Email: moraesgabrielti@gmail.com
+- LinkedIn: https://www.linkedin.com/in/gabrielsmoraesagile
+- Instagram: https://www.instagram.com/moraestech.bsb
 
-
-⭐ *This profile is under continuous improvement, just like good Agile projects.*
+Busco oportunidade 100% remota em Governança de TI/ITSM, com disponibilidade imediata.
